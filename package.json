@@ -1,6 +1,13 @@
 {
   "name": "@mahlogic/authkit-solid",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MahLogic/authkit-solid.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "AuthKit SolidJS 2.0 SDK",
   "type": "module",
   "main": "./dist/index.cjs",
