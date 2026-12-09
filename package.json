@@ -1,0 +1,63 @@
+{
+  "name": "@mahlogic/authkit-solid",
+  "version": "0.1.0",
+  "description": "AuthKit SolidJS 2.0 SDK",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup && tsc -p tsconfig.build.json && node scripts/copy-cts.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "license": "MIT",
+  "keywords": [
+    "workos",
+    "authkit",
+    "solid",
+    "solidjs",
+    "auth",
+    "mahlogic"
+  ],
+  "peerDependencies": {
+    "solid-js": "^2.0.0"
+  },
+  "dependencies": {
+    "@workos-inc/authkit-js": "^0.20.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.17",
+    "@solidjs/babel-plugin": "^2.0.4",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@solidjs/web": "^2.0.5",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.2",
+    "solid-js": "^2.0.5",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
